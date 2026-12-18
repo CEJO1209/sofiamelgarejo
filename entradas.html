@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entradas | Vivero Forestal de Chimbote</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-entradas">
+
+  <nav class="barra-nav">
+    <div class="contenedor nav-contenido">
+      <a href="index.html" class="marca">🌿 Vivero Forestal</a>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="atracciones.html">Atracciones</a></li>
+        <li><a href="entradas.html" class="activo">Entradas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="encabezado-principal">
+    <div class="contenedor encabezado-texto">
+      <h1>RESERVA TU ENTRADA</h1>
+      <p>Planifica tu visita familiar, escolar o turística al Vivero Forestal de Chimbote.</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="reserva-layout animar-entrada">
+
+      <form class="formulario-reserva" action="#" method="post">
+        <div class="campo">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej: Sofía Pérez" required>
+        </div>
+
+        <div class="fila-doble">
+          <div class="campo">
+            <label for="telefono">Teléfono / WhatsApp:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="987 654 321" required>
+          </div>
+          <div class="campo">
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+          </div>
+        </div>
+
+        <div class="fila-doble">
+          <div class="campo">
+            <label for="entrada">Fecha de entrada:</label>
+            <input type="date" id="entrada" name="entrada" required>
+          </div>
+          <div class="campo">
+            <label for="salida">Fecha de salida:</label>
+            <input type="date" id="salida" name="salida">
+          </div>
+        </div>
+
+        <div class="fila-doble">
+          <div class="campo">
+            <label for="adultos">Adultos:</label>
+            <input type="number" id="adultos" name="adultos" value="1" min="1">
+            <small>Mayores de 14 años - S/ 3.00</small>
+          </div>
+          <div class="campo">
+            <label for="ninos">Niños:</label>
+            <input type="number" id="ninos" name="ninos" value="0" min="0">
+            <small>Menores de 14 años - S/ 1.50</small>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="zona">Zona preferida:</label>
+          <select id="zona" name="zona">
+            <option value="">-- Elige una zona --</option>
+            <option value="parrillas">Parrillas</option>
+            <option value="botes">Botes</option>
+            <option value="juegos">Juegos</option>
+          </select>
+        </div>
+
+        <fieldset class="grupo-opciones">
+          <legend>Tipo de visita:</legend>
+          <div class="opciones-inline">
+            <label class="opcion-label"><input type="radio" name="tipo" value="familiar" checked> Familiar</label>
+            <label class="opcion-label"><input type="radio" name="tipo" value="colegio"> Colegio</label>
+            <label class="opcion-label"><input type="radio" name="tipo" value="tour"> Tour turístico</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="grupo-opciones">
+          <legend>¿Qué deseas incluir?</legend>
+          <div class="opciones-columna">
+            <label class="opcion-label"><input type="checkbox" name="incluir" value="parrilla"> Parrilla (S/ 10)</label>
+            <label class="opcion-label"><input type="checkbox" name="incluir" value="botes"> Botes cisne (S/ 15)</label>
+            <label class="opcion-label"><input type="checkbox" name="incluir" value="tren"> Tren turístico (S/ 5)</label>
+            <label class="opcion-label"><input type="checkbox" name="incluir" value="zoo"> Entrada a zoológico</label>
+            <label class="opcion-label"><input type="checkbox" name="incluir" value="bici"> Alquiler de bicicleta</label>
+            <label class="opcion-label"><input type="checkbox" name="incluir" value="guia"> Guía turístico</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="grupo-opciones">
+          <legend>Actividades adicionales:</legend>
+          <div class="opciones-columna">
+            <label class="opcion-label"><input type="checkbox" name="extras" value="ciudad"> Tour por la ciudad</label>
+            <label class="opcion-label"><input type="checkbox" name="extras" value="gastronomico"> Tour gastronómico</label>
+            <label class="opcion-label"><input type="checkbox" name="extras" value="cultural"> Tour cultural vivero</label>
+            <label class="opcion-label"><input type="checkbox" name="extras" value="fotos"> Sesión de fotos</label>
+          </div>
+        </fieldset>
+
+        <div class="campo">
+          <label for="comentarios">Comentarios:</label>
+          <textarea id="comentarios" name="comentarios" rows="3" placeholder="Ej: llevo torta o consulta por horarios de grupo"></textarea>
+        </div>
+
+        <div class="botones-form">
+          <button type="submit" class="btn btn-enviar">Reservar</button>
+          <button type="reset" class="btn btn-borrar">Borrar</button>
+        </div>
+      </form>
+
+      <aside class="panel-lateral-img animar-entrada retraso-2">
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Pinos_Radiata_en_el_Vivero_Forestal_de_Chimbote_01.jpg?width=800"
+          alt="Pinos en el Vivero Forestal de Chimbote"
+        >
+        <p><strong>Consejo:</strong> Llega temprano los fines de semana y feriados para aprovechar mejor las zonas de parrillas, botes y piscina.</p>
+      </aside>
+
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p><strong>Arquitectura Web 2026</strong></p>
+    <p>Estudiante: Sofía Melgarejo Bonifacio</p>
+    <p class="pie-nota">Proyecto académico · Chimbote, Áncash, Perú</p>
+  </footer>
+
+</body>
+</html>
